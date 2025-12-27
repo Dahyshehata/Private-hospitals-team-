@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Sehaty Misr - Medical Map Egypt",
+  "description": "A comprehensive app to locate and analyze private hospitals and medical centers across Egypt with real-time stats and map integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
